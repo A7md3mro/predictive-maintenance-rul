@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Data and trained models are reproducible: scripts/download_data.py + python -m pdm.train
+data/raw/
+models/
+
+# Large per-engine prediction dumps (the summary tables and figures are committed)
+reports/test_predictions_*.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+reports/train_log.txt
